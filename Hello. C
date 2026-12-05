@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main() {
+    printf("Hello, VLSI World!\n");
+    printf("My name is Sachin.\n");
+    printf("My journey towards VLSI Design starts here!");
+
+    return 0;
+}
